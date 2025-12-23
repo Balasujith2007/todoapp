@@ -1,0 +1,189 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+}
+#root{
+  min-height: 100vh;
+  width: 100%;
+}
+section{
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  background:linear-gradient(rgb(10, 166, 205) ,rgb(137, 137, 50));
+}
+.todo{
+  min-height: 80vh;
+  width: 100%;
+
+  display: flex;
+}
+.todo>.part1{
+  min-height: 80vh;
+  width: 35%;
+
+}
+.todo>.part2{
+  height: 80%;
+  width: 65%;
+  background-color: rgba(0, 0, 0, 0.292);;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  display: flex;
+  justify-content: center;
+  margin-right: 10px;
+  border-radius: 10px;
+  pointer-events: none;
+  transition: 1s linear;
+  color: rgba(231, 225, 225, 0.656);
+
+
+}
+.todo>.part2{
+  scale: 1.1;
+  
+}
+.part1>form{
+  width: 70%;
+  display: flex;
+  min-height: 70vh;
+  align-items: center;
+  flex-direction: column;
+  background:rgba(0, 0, 0, 0.292);
+  border: none;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+
+  border-radius: 20px;
+}
+.part1>form>button{
+  border-radius: 10px;
+  width: 70px;
+  height:30px;
+  color: white;
+  background-color: black;
+  
+}
+.part1{
+  width: 70%;
+  display: flex;
+  min-height: 70vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.todo-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+   transition: 1s;
+}
+.todo-container>.item{
+  width: 90%;
+  padding: 10px;
+  background:rgba(0, 0, 0, 0.292);;
+  border-radius: 10px;
+  border: none;
+  box-decoration-break: slice;
+  margin: 10px;
+  display: flex;
+  transition: 0.6s;
+  
+
+}
+.todo-container>.item>button{
+  gap: 10px;
+  justify-content: center;
+  align-items: flex-start;
+  color:white;
+  background-color:rgba(30, 199, 30, 0.626);
+  margin: 5px;
+  border-radius: 10px;
+  width: 80px;
+
+  
+  
+
+}
+
+#p1{
+  width: 70%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+  gap: 10px;
+  display: flex;
+  border-radius: 10px;
+  border: none;
+}
+#p2{
+  width: 70%;
+  display: flex;
+  min-height: 60px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+    gap: 10px;
+    display: flex;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+#del{
+  background-color: rgba(238, 55, 55, 0.645);
+}
+.part1>form{
+  gap: 20px;
+
+}
+.item{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+ 
+}
+.fa-solid fa-check{
+  color: rgb(77, 241, 77);
+  background-color: rgb(6, 64, 4);
+}
+#del{
+  margin-left: 10px;
+  color: red;
+  background-color: rgb(88, 6, 8);
+  width: 30px;
+  border-radius: 10px;
+  border: none;
+}
+#del:hover{
+  cursor: pointer;
+  height: 100px;
+  transform:smooth;
+  transition: 0.5s;
+
+}
+.todo-container:hover{
+  scale: 1.1;
+}
+#tick{
+  color: rgb(27, 239, 66);
+  background-color: rgb(5, 54, 28);
+  width: 30px;
+  border-radius: 10px;
+  border: none;
+}
+.todo-container>.item:hover{
+  scale: 1.1;
+  
+}
+.finished{
+  opacity: 0.5
+}
